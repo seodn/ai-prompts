@@ -10,7 +10,7 @@ Use this checklist for new website launches, existing website audits and SEO cli
 - [ ] Google Business Profile (GBP) linked to the website, where eligible
 - [ ] Google Ads conversion and remarketing tags, if running ads
 - [ ] Google Merchant Center and product feed, for e-commerce
-- [ ] Google Maps integration, where relevant
+- [ ] Google Maps integration above the footer
 - [ ] Google Search Console linked with GA4
 - [ ] Google Ads linked with GA4 and Merchant Center, where applicable
 - [ ] XML sitemap submitted to Google Search Console
